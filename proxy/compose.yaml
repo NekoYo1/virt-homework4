@@ -1,0 +1,8 @@
+services:
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "8090:80"            # ← хост 8090 → контейнер 80 (как требует проверка)
+    volumes:
+      - ./default.conf:/etc/nginx/conf.d/default.conf:ro
+    restart: unless-stopped
