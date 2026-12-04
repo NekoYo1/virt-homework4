@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .venv/
+*.tar
+terraform-docker.tar
+terraform.tar
