@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_URL="https://github.com/NekoYo1/shvirtd-example-python.git"
+REPO_URL="https://github.com/NekoYo1/virt-homework4.git"
 TARGET_DIR="/opt/shvirtd-example-python"
 
 if [ ! -d "$TARGET_DIR" ]; then
